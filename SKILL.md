@@ -233,7 +233,7 @@ is always clean JSON. Use `jq` to extract fields.
 
 | Task | Command |
 |------|---------|
-| Fetch a single web page (with JS rendering & anti-bot bypass) | `uprock ai crawl <url> --content` |
+| Fetch a single web page (with JS rendering, from a real device) | `uprock ai crawl <url> --content` |
 | Search the web across multiple engines & regions | `uprock ai research "<query>"` |
 | Verify site availability & Core Web Vitals across regions | `uprock ai verify <url>` (`sweep` is a deprecated alias) |
 | Retrieve a `crawl://` or `sweep://` resource URI | `uprock ai fetch "<uri>"` |
